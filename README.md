@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,50:6366f1,100:2563eb&height=210&section=header&text=Hi%20there%2C%20I%27m%20Deepak%20Kumar%20%F0%9F%91%8B&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Real-Time%20Web%20%26%20WebRTC%20%7C%20MERN%20Stack&descAlignY=58&descSize=17" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,100:2563eb&height=200&section=header&text=Hi%20there,%20I%27m%20Deepak%20Kumar&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20WebRTC%20%7C%20MERN%20Stack&descAlignY=58&descSize=18" width="100%"/>
 
 <p align="center">
   <a href="mailto:kr10deepak19@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
@@ -68,8 +68,8 @@ Full-stack developer focused on building fast, real-time web applications and cl
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kr-deepak17&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kr-deepak17&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=kr-deepak17&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=kr-deepak17&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
 </p>
 
 <p align="center">
@@ -81,7 +81,7 @@ Full-stack developer focused on building fast, real-time web applications and cl
 ### 🎯 GitHub Contributions
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kr-deepak17&theme=react-dark&hide_border=true"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kr-deepak17&theme=tokyonight" width="95%"/>
 </p>
 
 ---
@@ -90,10 +90,10 @@ Full-stack developer focused on building fast, real-time web applications and cl
 
 <div align="center">
 
-![snake gif](https://raw.githubusercontent.com/kr-deepak17/kr-deepak17/output/github-snake-dark.svg)
+<img src="https://raw.githubusercontent.com/kr-deepak17/kr-deepak17/output/github-snake-dark.svg" alt="Contribution Snake" width="100%"/>
 
 </div>
 
 ---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,50:6366f1,100:4f46e5&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:4f46e5&height=100&section=footer" width="100%"/>
